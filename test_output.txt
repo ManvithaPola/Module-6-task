@@ -1,0 +1,27 @@
+test_broken_index_file_is_left_alone (test_ingest.TestFailures.test_broken_index_file_is_left_alone) ... ok
+test_failed_run_does_not_create_an_index (test_ingest.TestFailures.test_failed_run_does_not_create_an_index) ... ok
+test_missing_column_fails_and_index_is_untouched (test_ingest.TestFailures.test_missing_column_fails_and_index_is_untouched) ... ok
+test_missing_csv_file (test_ingest.TestFailures.test_missing_csv_file) ... ok
+test_no_temp_files_left_behind (test_ingest.TestFailures.test_no_temp_files_left_behind) ... ok
+test_failed_8_dec_run_leaves_the_file_byte_for_byte_the_same (test_ingest.TestRealFiles.test_failed_8_dec_run_leaves_the_file_byte_for_byte_the_same) ... ok
+test_full_sequence (test_ingest.TestRealFiles.test_full_sequence) ... ok
+test_bad_rows_are_rejected_with_a_reason (test_ingest.TestRows.test_bad_rows_are_rejected_with_a_reason) ... ok
+test_columns_in_other_order_and_quoted_comma (test_ingest.TestRows.test_columns_in_other_order_and_quoted_comma) ... ok
+test_conflict_keeps_old_entry (test_ingest.TestRows.test_conflict_keeps_old_entry) ... ok
+test_copies_differing_only_in_price_are_conflicting (test_ingest.TestRows.test_copies_differing_only_in_price_are_conflicting) ... ok
+test_each_stored_field_counts_as_change (test_ingest.TestRows.test_each_stored_field_counts_as_change) ... ok
+test_edges_of_the_window_are_valid (test_ingest.TestRows.test_edges_of_the_window_are_valid) ... ok
+test_first_load (test_ingest.TestRows.test_first_load) ... ok
+test_identical_copies_are_duplicates (test_ingest.TestRows.test_identical_copies_are_duplicates) ... ok
+test_index_entry_fields (test_ingest.TestRows.test_index_entry_fields) ... ok
+test_missing_sku_is_deleted (test_ingest.TestRows.test_missing_sku_is_deleted) ... ok
+test_price_stock_timestamp_only_is_unchanged (test_ingest.TestRows.test_price_stock_timestamp_only_is_unchanged) ... ok
+test_rejected_row_keeps_old_entry_and_is_not_deleted (test_ingest.TestRows.test_rejected_row_keeps_old_entry_and_is_not_deleted) ... ok
+test_row_numbers_with_blank_line_and_multiline_cell (test_ingest.TestRows.test_row_numbers_with_blank_line_and_multiline_cell) ... ok
+test_running_the_same_file_twice (test_ingest.TestRows.test_running_the_same_file_twice) ... ok
+test_sku_rejected_before_can_come_in_as_new (test_ingest.TestRows.test_sku_rejected_before_can_come_in_as_new) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.143s
+
+OK

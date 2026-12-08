@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850" font-family="Arial, Helvetica, sans-serif" fill="black">
+<defs><marker id="head" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="black"/></marker></defs>
+<rect width="1000" height="850" fill="white"/>
+<rect x="330" y="40" width="300" height="80" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="64" font-size="14" font-weight="bold">Catalogue file (CSV)</text>
+<text x="342" y="84" font-size="14">from Merchandising, every night</text>
+<text x="342" y="104" font-size="14">at 01:00. 9 columns per product.</text>
+<rect x="330" y="155" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="179" font-size="14" font-weight="bold">1. Check the header</text>
+<text x="342" y="199" font-size="14">are all 9 columns there?</text>
+<rect x="330" y="250" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="274" font-size="14" font-weight="bold">2. Check each row</text>
+<text x="342" y="294" font-size="14">trim spaces, check the rules</text>
+<rect x="330" y="345" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="369" font-size="14" font-weight="bold">3. Look for duplicates</text>
+<text x="342" y="389" font-size="14">same sku appears more than once?</text>
+<rect x="330" y="440" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="464" font-size="14" font-weight="bold">4. Compare with the index</text>
+<text x="342" y="484" font-size="14">new / changed / unchanged (hash)</text>
+<rect x="330" y="535" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="559" font-size="14" font-weight="bold">5. Deletions</text>
+<text x="342" y="579" font-size="14">in the index but not in the file?</text>
+<rect x="330" y="630" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="654" font-size="14" font-weight="bold">6. Save the index</text>
+<text x="342" y="674" font-size="14">temp file first, then replace</text>
+<rect x="330" y="725" width="300" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="342" y="749" font-size="14" font-weight="bold">Run report</text>
+<text x="342" y="769" font-size="14">status, counts, deleted SKUs</text>
+<path d="M480 120 V155" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M480 215 V250" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M480 310 V345" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M480 405 V440" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M480 500 V535" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M480 595 V630" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M480 690 V725" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<rect x="20" y="40" width="240" height="56" fill="white" stroke="black" stroke-width="2"/>
+<text x="32" y="64" font-size="14" font-weight="bold">Live pricing service</text>
+<text x="32" y="84" font-size="14">price_inr (not in the index)</text>
+<rect x="20" y="106" width="240" height="56" fill="white" stroke="black" stroke-width="2"/>
+<text x="32" y="130" font-size="14" font-weight="bold">Live stock service</text>
+<text x="32" y="150" font-size="14">stock (not in the index)</text>
+<path d="M330 65 H260" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M330 108 H260" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<rect x="20" y="170" width="240" height="100" fill="white" stroke="black" stroke-width="2"/>
+<text x="32" y="194" font-size="14" font-weight="bold">STOP: run fails</text>
+<text x="32" y="214" font-size="14">column missing, so nothing</text>
+<text x="32" y="234" font-size="14">is read and the index is</text>
+<text x="32" y="254" font-size="14">not touched</text>
+<path d="M330 185 H260" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<text x="280" y="178" font-size="13" font-style="italic">no</text>
+<rect x="700" y="250" width="250" height="160" fill="white" stroke="black" stroke-width="2"/>
+<text x="712" y="274" font-size="14" font-weight="bold">Quarantine list</text>
+<text x="712" y="294" font-size="14">rows that were rejected,</text>
+<text x="712" y="314" font-size="14">with the reason.</text>
+<text x="712" y="334" font-size="14">Merchandising fixes them</text>
+<text x="712" y="354" font-size="14">in the source file.</text>
+<path d="M630 280 H700" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M630 375 H700" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<text x="640" y="270" font-size="13" font-style="italic">bad row</text>
+<text x="640" y="365" font-size="13" font-style="italic">conflict</text>
+<rect x="700" y="620" width="250" height="80" fill="white" stroke="black" stroke-width="2"/>
+<text x="712" y="644" font-size="14" font-weight="bold">Product index</text>
+<text x="712" y="664" font-size="14">name, category, description,</text>
+<text x="712" y="684" font-size="14">returnable, return window, hash</text>
+<path d="M630 660 H700" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<path d="M825 620 V470 H630" fill="none" stroke="black" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#head)"/>
+<text x="835" y="540" font-size="13" font-style="italic">step 4 reads</text>
+<text x="835" y="556" font-size="13" font-style="italic">the old entry</text>
+<rect x="700" y="725" width="250" height="100" fill="white" stroke="black" stroke-width="2"/>
+<text x="712" y="749" font-size="14" font-weight="bold">Support assistant</text>
+<text x="712" y="769" font-size="14">searches the product index and</text>
+<text x="712" y="789" font-size="14">asks the live services for</text>
+<text x="712" y="809" font-size="14">price and stock</text>
+<path d="M825 700 V725" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+</svg>

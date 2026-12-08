@@ -1,0 +1,90 @@
+{
+  "AF-9100": {
+    "name": "Air fryer",
+    "category": "Kitchen",
+    "description": "4-litre air fryer with 8 cooking presets.",
+    "returnable": true,
+    "return_window_days": 10,
+    "hash": "d8e261d4cbea13689723026b5e534c5b822374f8553c230a5428b50a9afd72dc"
+  },
+  "BL-2203": {
+    "name": "Mixer grinder",
+    "category": "Kitchen",
+    "description": "750 W mixer grinder with three steel jars and a 2-year warranty.",
+    "returnable": true,
+    "return_window_days": 10,
+    "hash": "94b20c84c9cb62759c96102f8048c917d3e866516d03302874220e3adeed8f4b"
+  },
+  "BP-5100": {
+    "name": "Laptop backpack",
+    "category": "Bags",
+    "description": "Water-resistant backpack with a padded 15.6-inch laptop sleeve.",
+    "returnable": true,
+    "return_window_days": 15,
+    "hash": "d14e6ad6f52ab1cc92349325dff1fb89fee7d88277a740078cbf92565e4128d9"
+  },
+  "CR-6100": {
+    "name": "Ceramic mug set",
+    "category": "Kitchen",
+    "description": "Set of four 350 ml ceramic mugs.",
+    "returnable": true,
+    "return_window_days": 7,
+    "hash": "0567803385df0be8f1e68184b38cbd99e37e10207b2439c7a4ea63cfa36c2178"
+  },
+  "EB-1001": {
+    "name": "Wireless earbuds",
+    "category": "Audio",
+    "description": "True wireless earbuds with a charging case. Not returnable for hygiene reasons.",
+    "returnable": false,
+    "return_window_days": 0,
+    "hash": "ef500044aa6bfb9f53170b72e45d94ae1b8bff1d5c22b50f400fbb08c376d5f1"
+  },
+  "HP-4710": {
+    "name": "Bluetooth headphones",
+    "category": "Audio",
+    "description": "Over-ear wireless headphones with a 30-hour battery and USB-C charging.",
+    "returnable": true,
+    "return_window_days": 7,
+    "hash": "b9d1b37a63d0809f23eadb2211b0fee4c45a2121421759ef1f57de45f9bee49c"
+  },
+  "KT-4588": {
+    "name": "Electric kettle",
+    "category": "Kitchen",
+    "description": "1.5-litre stainless steel kettle with auto shut-off.",
+    "returnable": true,
+    "return_window_days": 10,
+    "hash": "6880d9d80c7aaf9550b3b0b3ffc1b2849c9b157ee0d85d1a1d6b292be96da762"
+  },
+  "SH-4521": {
+    "name": "Running shoes",
+    "category": "Footwear",
+    "description": "Lightweight running shoes with a cushioned sole. Sizes 6 to 11.",
+    "returnable": true,
+    "return_window_days": 15,
+    "hash": "4a39e96a49dea91b381954d5c2fcaf78fdb42b1496400f063399508a0f6d1764"
+  },
+  "SL-0907": {
+    "name": "Flip-flops",
+    "category": "Footwear",
+    "description": "Rubber flip-flops for everyday use.",
+    "returnable": true,
+    "return_window_days": 7,
+    "hash": "797dfa3ab146100b573c39d45f3e9a02662a880fdc064d57215e91232bf4b138"
+  },
+  "SP-8000": {
+    "name": "Bluetooth speaker",
+    "category": "Audio",
+    "description": "Portable waterproof speaker with a 12-hour battery.",
+    "returnable": true,
+    "return_window_days": 10,
+    "hash": "0e5c34da4a692a24de1a63be50e58d34fa1b9e7008b6b9efbef8c553b180b5bc"
+  },
+  "TW-0001": {
+    "name": "Bath towel",
+    "category": "Home",
+    "description": "Cotton bath towel. 70 x 140 cm.",
+    "returnable": true,
+    "return_window_days": 7,
+    "hash": "06ec080ef3a16ede10fe150b260abfcd34648efb6e9a2cb8dd53f47aeaaecfa4"
+  }
+}
